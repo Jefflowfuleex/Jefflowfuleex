@@ -1,32 +1,34 @@
-<img src="assets/banner.svg" width="100%" alt="Jeff Low · Technical Founder · AI &amp; Biotech">
+<img src="assets/banner.svg" width="100%" alt="Jeff Low · Technical Founder · AI engineering for human cell research">
 
-I build **AI agent systems** and **software for human cell research** in Singapore. I also lead work on autologous cell technologies that use a person’s own cells without genetic modification.
+I’m **Jeff Low**, a technical founder based in Singapore. I build **multi-agent AI systems** and **biotechnology research software**. At UL Bio, I develop Human Cell OS to help researchers trace how a result was produced.
 
-[Human Cell OS Tools](https://github.com/Jefflowfuleex/human-cell-os-tools) &nbsp; · &nbsp; [ACN Ventures](https://www.acn.ventures/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/jefflow/)
+[ACN Ventures](https://www.acn.ventures/) · [UL Cell](https://www.ulcell.bio/) · [LinkedIn](https://www.linkedin.com/in/jefflow/)
 
-## Biotech research software
+## Human cell research
+
+My biotech work focuses on **autologous cell technologies**, which use a person’s own cells without genetic modification.
 
 ### <a href="https://github.com/Jefflowfuleex/human-cell-os-tools"><img src="assets/cell.svg" width="45" height="36" alt="" align="absmiddle">Human Cell OS Tools</a>
 
-At **UL Bio**, I build Python software for Human Cell OS so researchers can trace each output to the task that produced it, the checks it passed and its earlier versions.
+I published the Python workflow tools from Human Cell OS separately. The scheduler waits for prerequisite tasks to pass their checks. The version tracker records a SHA-256 digest for each saved output.
 
-The public toolkit includes a task scheduler, output checks and SHA-256 version tracking. **All 16 tests run locally without research data.**
+[Python source](https://github.com/Jefflowfuleex/human-cell-os-tools/blob/c71894dfc6498d09c88bcaf9b931abd39473b1f2/dag_runtime.py) · [16 unit tests](https://github.com/Jefflowfuleex/human-cell-os-tools/blob/c71894dfc6498d09c88bcaf9b931abd39473b1f2/test_dag_runtime.py) · [Run locally](https://github.com/Jefflowfuleex/human-cell-os-tools#run-the-checks)
+
+The tests check scheduling, retries and version tracking. They run locally without research data.
 
 ## AI engineering
 
-**ACN OS and Dot COS** · I design multi-agent workflows that track who authorised each task, what the agent delivered and whether a reviewer accepted the result.
-
-**[TopGEOClaim](https://topgeoclaim.com)** · I build bilingual AI publishing tools that connect generated text to its sources and check permissions before publication.
-
-`Python` `TypeScript` `OpenAI API` `Model Context Protocol` `PostgreSQL`
-
-## Other public tools
-
-I open-source reusable components from work I do for my companies and clients.
+**ACN OS and Dot COS** let me trace an AI agent’s work from the original instruction to the reviewer’s decision. I design the task routing, permission checks and recovery logic.
 
 ### <a href="https://github.com/topgeoclaim/signalos-playbook"><img src="assets/signal.svg" width="45" height="36" alt="" align="absmiddle">SignalOS Playbook</a>
 
-Check whether a page loads without signing in and whether `robots.txt` allows AI crawlers. The playbook includes review templates for AI-written content.
+At **[TopGEOClaim](https://topgeoclaim.com)**, I build tools for generative engine optimization (GEO). The [SignalOS Python checker](https://github.com/topgeoclaim/signalos-playbook/blob/main/tools/signalos_check.py) tests whether a page loads without a login, which AI crawlers its rules allow and whether it publishes structured data.
+
+`Python` `TypeScript` `OpenAI API` `Model Context Protocol` `PostgreSQL`
+
+## Other engineering work
+
+I open-source reusable components from the software I build for my companies and clients.
 
 ### <a href="https://github.com/Jefflowfuleex/accountbuddy-invoice-match-demo"><img src="assets/invoices.svg" width="45" height="36" alt="" align="absmiddle">AccountBuddy Demo</a>
 
@@ -80,6 +82,6 @@ Check whether a page loads without signing in and whether `robots.txt` allows AI
 
 ---
 
-**Interested in AI for life sciences?** I welcome collaborations on research software, data validation and AI agents.
+**Research collaboration** · I welcome conversations with scientists and engineers working on AI agents, research software and evidence tracking in cell biology.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/jefflow/) &nbsp; · &nbsp; [TopGEOClaim on LinkedIn](https://www.linkedin.com/company/topgeoclaim/)
+[Connect on LinkedIn](https://www.linkedin.com/in/jefflow/) · [TopGEOClaim on LinkedIn](https://www.linkedin.com/company/topgeoclaim/)
