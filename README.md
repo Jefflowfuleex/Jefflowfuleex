@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" alt="Jeff Low, Technical Founder. AI systems for real business operations. AI does the work, checks verify it, people approve." width="100%">
 
-<p>I design and build software for my own businesses and clients: finance operations, AI search visibility and multi-agent automation. What can be reused, I open-source.</p>
+<p>I build software for my own businesses and clients, including finance tools, AI publishing workflows and systems for coordinating AI agents. I open-source reusable tools and components from that work.</p>
 
 <p><a href="https://github.com/topgeoclaim/signalos-playbook"><b>Open-source playbook</b></a> · <a href="https://topgeoclaim.com">Website</a> · <a href="https://www.linkedin.com/company/topgeoclaim/">LinkedIn</a></p>
 
@@ -11,29 +11,29 @@
 
 <h2>Systems I'm building</h2>
 
-<h3>Finance document matching</h3>
+<h3>AccountBuddy · Finance document matching</h3>
 <p>Matches invoices, packing lists, quotes and emails. People review the exceptions, and each item keeps its evidence.<br><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Next.js</code></p>
 
-<h3>Multi-agent operations</h3>
+<h3>ACN OS / Dot COS · Multi-agent operations</h3>
 <p>Records what AI agents were asked to do, who authorised it, what they produced and whether it was accepted.<br><code>TypeScript</code> <code>Cloudflare Workers</code> <code>Playwright</code></p>
 
-<h3>AI search visibility (GEO/SEO) · prototype</h3>
+<h3>TopGEOClaim · AI search visibility (GEO/SEO) prototype</h3>
 <p>A bilingual content workspace with review, channel authorisation, budget reservation and publishing jobs.<br><code>TypeScript</code> <code>Fastify</code> <code>React</code></p>
 
 <h2>Also built</h2>
 
 <table>
 <tr><td><b>B2B sourcing marketplace</b></td><td>Catalogue search, sourcing enquiries, events directory</td></tr>
-<tr><td><b>Business networking (MVP)</b></td><td>Hosts, curated tables, applications, follow-ups</td></tr>
-<tr><td><b>CRM and AI automation</b></td><td>Digital menus, preorders, catering enquiries</td></tr>
-<tr><td><b>Workforce services</b></td><td>Business websites and supporting web tools</td></tr>
+<tr><td><b>MyBX / Business Exchange</b></td><td>Hosts, curated tables, applications, follow-ups</td></tr>
+<tr><td><b>Knights Express / Oasis Café</b></td><td>Digital menus, preorders, catering enquiries</td></tr>
+<tr><td><b>TalentPool</b></td><td>Business websites and supporting web tools</td></tr>
 <tr><td><b>Exchange platform</b></td><td>Earlier venture work</td></tr>
 <tr><td><b>Utilities</b></td><td>Partner routing, question coverage checker</td></tr>
 </table>
 
 <h2>Research</h2>
 
-<p><b>AI-assisted drug discovery.</b> Python research workflows for task orchestration, evidence tracking and data validation. Research software, not a medical product.</p>
+<p><b>UL Bio / Human Cell OS.</b> Python research workflows for task orchestration, evidence tracking and data validation. Research software, not a medical product.</p>
 
 <h2>Core stack</h2>
 
