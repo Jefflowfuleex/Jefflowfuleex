@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" width="100%" alt="Jeff Low · Technical Founder · AI engineering for human cell research">
 
-I’m **Jeff Low**, a technical founder based in Singapore. I build **multi-agent AI systems** and **biotechnology research software**. At UL Bio, I develop Human Cell OS to help researchers trace how a result was produced.
+I’m **Jeff Low**, a Singapore-based technical founder in **AI and biotechnology**. I build multi-agent AI systems and research software for human cell biology.
 
 [ACN Ventures](https://www.acn.ventures/) · [UL Cell](https://www.ulcell.bio/) · [LinkedIn](https://www.linkedin.com/in/jefflow/)
 
@@ -10,11 +10,11 @@ My biotech work focuses on **autologous cell technologies**, which use a person�
 
 ### <a href="https://github.com/Jefflowfuleex/human-cell-os-tools"><img src="assets/cell.svg" width="45" height="36" alt="" align="absmiddle">Human Cell OS Tools</a>
 
-I published the Python workflow tools from Human Cell OS separately. The scheduler waits for prerequisite tasks to pass their checks. The version tracker records a SHA-256 digest for each saved output.
+At **UL Bio**, I develop **Human Cell OS** to help researchers trace how a result was produced. I published **Human Cell OS Tools** as a standalone Python toolkit for task scheduling, output verification and version tracking.
 
 [Python source](https://github.com/Jefflowfuleex/human-cell-os-tools/blob/c71894dfc6498d09c88bcaf9b931abd39473b1f2/dag_runtime.py) · [16 unit tests](https://github.com/Jefflowfuleex/human-cell-os-tools/blob/c71894dfc6498d09c88bcaf9b931abd39473b1f2/test_dag_runtime.py) · [Run locally](https://github.com/Jefflowfuleex/human-cell-os-tools#run-the-checks)
 
-The tests check scheduling, retries and version tracking. They run locally without research data.
+The tests run locally without research data. [Cite Human Cell OS Tools](https://github.com/Jefflowfuleex/human-cell-os-tools#how-to-cite).
 
 ## AI engineering
 
