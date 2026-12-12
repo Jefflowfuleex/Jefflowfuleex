@@ -1,35 +1,43 @@
-<img src="assets/banner.svg" width="100%" alt="Jeff Low · Technical Founder · Singapore">
+<img src="assets/banner.svg" width="100%" alt="Jeff Low · Technical Founder · AI &amp; Biotech">
 
-I build software for my businesses and clients, from invoice matching to AI publishing workflows. **I open-source the parts other teams can reuse.**
+I build **AI agent systems** and **software for human cell research** in Singapore. I also lead work on autologous cell technologies that use a person’s own cells without genetic modification.
 
-[ACN Ventures](https://www.acn.ventures/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/jefflow/)
+[Human Cell OS Tools](https://github.com/Jefflowfuleex/human-cell-os-tools) &nbsp; · &nbsp; [ACN Ventures](https://www.acn.ventures/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/jefflow/)
 
-## Open source
+## Biotech research software
 
-Both projects use the MIT licence and run with Python’s standard library.
+### <a href="https://github.com/Jefflowfuleex/human-cell-os-tools"><img src="assets/cell.svg" width="45" height="36" alt="" align="absmiddle">Human Cell OS Tools</a>
 
-### <a href="https://github.com/Jefflowfuleex/accountbuddy-invoice-match-demo"><img src="assets/invoices.svg" width="45" height="36" alt="" align="absmiddle">AccountBuddy Demo</a>
+At **UL Bio**, I build Python software for Human Cell OS so researchers can trace each output to the task that produced it, the checks it passed and its earlier versions.
 
-**100 units invoiced, 80 delivered.** This demo flags the 20-unit gap and traces it back to the purchase order, invoice and delivery record.
+The public toolkit includes a task scheduler, output checks and SHA-256 version tracking. **All 16 tests run locally without research data.**
+
+## AI engineering
+
+**ACN OS and Dot COS** · I design multi-agent workflows that track who authorised each task, what the agent delivered and whether a reviewer accepted the result.
+
+**[TopGEOClaim](https://topgeoclaim.com)** · I build bilingual AI publishing tools that connect generated text to its sources and check permissions before publication.
+
+`Python` `TypeScript` `OpenAI API` `Model Context Protocol` `PostgreSQL`
+
+## Other public tools
+
+I open-source reusable components from work I do for my companies and clients.
 
 ### <a href="https://github.com/topgeoclaim/signalos-playbook"><img src="assets/signal.svg" width="45" height="36" alt="" align="absmiddle">SignalOS Playbook</a>
 
-Test whether a page loads without a login and whether `robots.txt` allows AI crawlers. The playbook also includes review templates for AI-written content.
+Check whether a page loads without signing in and whether `robots.txt` allows AI crawlers. The playbook includes review templates for AI-written content.
 
-## Systems I’m building
+### <a href="https://github.com/Jefflowfuleex/accountbuddy-invoice-match-demo"><img src="assets/invoices.svg" width="45" height="36" alt="" align="absmiddle">AccountBuddy Demo</a>
 
-- **ACN OS / Dot COS** records who authorised each AI task, what the agent delivered and whether the work was accepted.
-
-- **AccountBuddy** matches invoices against packing lists, quotes and emails so reviewers can investigate exceptions.
-
-- **[TopGEOClaim](https://topgeoclaim.com)** is a bilingual prototype for AI search visibility. Teams can review content, manage channel permissions and plan publishing budgets.
-
-- **UL Bio / Human Cell OS** coordinates research tasks, tracks evidence and validates data in Python. For research use only.
+**100 units invoiced, 80 delivered.** The demo flags the gap and identifies the purchase order, invoice and delivery record behind it.
 
 <details>
-<summary><strong>More projects and utilities</strong></summary>
+<summary><strong>Business software and other projects</strong></summary>
 
 <ul>
+<li><b>AccountBuddy</b> · Invoice matching and exception review for finance teams</li>
+<li><b>TopGEOClaim</b> · Bilingual content workflows, channel permissions and publishing budgets</li>
 <li><b>B2B sourcing marketplace</b> · Catalogue search, sourcing enquiries, events directory</li>
 <li><b>MyBX / Business Exchange</b> · Hosts, curated tables, applications, follow-ups</li>
 <li><b>Knights Express / Oasis Café</b> · Digital menus, preorders, catering enquiries</li>
@@ -44,6 +52,7 @@ Test whether a page loads without a login and whether `robots.txt` allows AI cra
 <summary><strong>Technology stack</strong></summary>
 
 <ul>
+<li><b>Human Cell OS Tools</b> · Python, unittest, SHA-256</li>
 <li><b>AccountBuddy</b> · Python, FastAPI, PostgreSQL, Next.js</li>
 <li><b>ACN OS / Dot COS</b> · TypeScript, Cloudflare Workers, Playwright</li>
 <li><b>TopGEOClaim</b> · TypeScript, Fastify, React</li>
@@ -71,6 +80,6 @@ Test whether a page loads without a login and whether `robots.txt` allows AI cra
 
 ---
 
-**Open to collaboration** with founders, developers and researchers. I can walk you through private projects on request.
+**Interested in AI for life sciences?** I welcome collaborations on research software, data validation and AI agents.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/jefflow/) &nbsp; · &nbsp; [TopGEOClaim on LinkedIn](https://www.linkedin.com/company/topgeoclaim/)
