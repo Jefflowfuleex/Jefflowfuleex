@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Jeff Low · Technical Founder · AI engineering for human cell research">
+<img src="assets/banner.svg" width="100%" alt="Technical founder · AI for human cell research · AI agents and research software">
 
 I’m **Jeff Low**, a Singapore-based technical founder in **AI and biotechnology**. I build multi-agent AI systems and research software for human cell biology.
 
