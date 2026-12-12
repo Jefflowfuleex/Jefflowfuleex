@@ -1,57 +1,76 @@
-<img src="assets/banner.svg" alt="Jeff Low, Technical Founder. AI systems for real business operations. AI does the work, checks verify it, people approve." width="100%">
+<img src="assets/banner.svg" width="100%" alt="Jeff Low · Technical Founder · Singapore">
 
-<p>I build software for my own businesses and clients, including finance tools, AI publishing workflows and systems for coordinating AI agents. I open-source reusable tools and components from that work.</p>
+I build software for my businesses and clients, from invoice matching to AI publishing workflows. **I open-source the parts other teams can reuse.**
 
-<p><a href="https://github.com/topgeoclaim/signalos-playbook"><b>Open-source playbook</b></a> · <a href="https://topgeoclaim.com">Website</a> · <a href="https://www.linkedin.com/company/topgeoclaim/">LinkedIn</a></p>
+[ACN Ventures](https://www.acn.ventures/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/jefflow/)
 
-<h2>Open source</h2>
+## Open source
 
-<h3><a href="https://github.com/topgeoclaim/signalos-playbook">Quality-gated AI content for search visibility</a></h3>
-<p>A playbook, templates, industry packs and a Python checker, so AI-written content is reviewed before it goes out. MIT licensed.</p>
+Both projects use the MIT licence and run with Python’s standard library.
 
-<h2>Systems I'm building</h2>
+### <a href="https://github.com/Jefflowfuleex/accountbuddy-invoice-match-demo"><img src="assets/invoices.svg" width="45" height="36" alt="" align="absmiddle">AccountBuddy Demo</a>
 
-<h3>AccountBuddy · Finance document matching</h3>
-<p>Matches invoices, packing lists, quotes and emails. People review the exceptions, and each item keeps its evidence.<br><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Next.js</code></p>
+**100 units invoiced, 80 delivered.** This demo flags the 20-unit gap and traces it back to the purchase order, invoice and delivery record.
 
-<h3>ACN OS / Dot COS · Multi-agent operations</h3>
-<p>Records what AI agents were asked to do, who authorised it, what they produced and whether it was accepted.<br><code>TypeScript</code> <code>Cloudflare Workers</code> <code>Playwright</code></p>
+### <a href="https://github.com/topgeoclaim/signalos-playbook"><img src="assets/signal.svg" width="45" height="36" alt="" align="absmiddle">SignalOS Playbook</a>
 
-<h3>TopGEOClaim · AI search visibility (GEO/SEO) prototype</h3>
-<p>A bilingual content workspace with review, channel authorisation, budget reservation and publishing jobs.<br><code>TypeScript</code> <code>Fastify</code> <code>React</code></p>
+Test whether a page loads without a login and whether `robots.txt` allows AI crawlers. The playbook also includes review templates for AI-written content.
 
-<h2>Also built</h2>
+## Systems I’m building
 
-<table>
-<tr><td><b>B2B sourcing marketplace</b></td><td>Catalogue search, sourcing enquiries, events directory</td></tr>
-<tr><td><b>MyBX / Business Exchange</b></td><td>Hosts, curated tables, applications, follow-ups</td></tr>
-<tr><td><b>Knights Express / Oasis Café</b></td><td>Digital menus, preorders, catering enquiries</td></tr>
-<tr><td><b>TalentPool</b></td><td>Business websites and supporting web tools</td></tr>
-<tr><td><b>Exchange platform</b></td><td>Earlier venture work</td></tr>
-<tr><td><b>Utilities</b></td><td>Partner routing, question coverage checker</td></tr>
-</table>
+- **ACN OS / Dot COS** records who authorised each AI task, what the agent delivered and whether the work was accepted.
 
-<h2>Research</h2>
+- **AccountBuddy** matches invoices against packing lists, quotes and emails so reviewers can investigate exceptions.
 
-<p><b>UL Bio / Human Cell OS.</b> Python research workflows for task orchestration, evidence tracking and data validation. Research software, not a medical product.</p>
+- **[TopGEOClaim](https://topgeoclaim.com)** is a bilingual prototype for AI search visibility. Teams can review content, manage channel permissions and plan publishing budgets.
 
-<h2>Core stack</h2>
-
-<table>
-<tr><td><b>AI</b></td><td>Claude Code · Codex · OpenAI API · Model Context Protocol</td></tr>
-<tr><td><b>Code</b></td><td>Python · TypeScript · React · Next.js · Node.js · FastAPI</td></tr>
-<tr><td><b>Data and cloud</b></td><td>PostgreSQL · Supabase · Cloudflare · Vercel · Docker</td></tr>
-<tr><td><b>Quality</b></td><td>Playwright · Vitest · GitHub Actions</td></tr>
-</table>
+- **UL Bio / Human Cell OS** coordinates research tasks, tracks evidence and validates data in Python. For research use only.
 
 <details>
-<summary>Also used or tried</summary>
-<p><b>AI agents and editors:</b> Grok, Grok Bot, Gemini CLI, Cursor, Antigravity, Muse, OpenBot, Hermes, OpenHands, WorkBuddy, CodeBuddy, Docker cagent, TradingAgents<br>
-<b>Models:</b> Claude, Gemini, Grok, Kimi, DeepSeek, Qwen, Ollama<br>
-<b>Research and content:</b> CellTypist, Crawl4AI, Wigolo, SheetAgent, Streamlit, Open Design, InkOS, Hypit, Postiz, Obsidian, OpenWhispr, Typeless<br>
-<b>Development:</b> JavaScript, SQL, Vite, Tailwind CSS, Fastify, Express, Stripe, SQLite, SQLAlchemy, Drizzle, Prisma, Railway, Supabase CLI, Cloudflare Tunnel, GitHub CLI, uv, Bun</p>
+<summary><strong>More projects and utilities</strong></summary>
+
+<ul>
+<li><b>B2B sourcing marketplace</b> · Catalogue search, sourcing enquiries, events directory</li>
+<li><b>MyBX / Business Exchange</b> · Hosts, curated tables, applications, follow-ups</li>
+<li><b>Knights Express / Oasis Café</b> · Digital menus, preorders, catering enquiries</li>
+<li><b>TalentPool</b> · Business websites and supporting web tools</li>
+<li><b>Exchange platform</b> · Earlier venture work</li>
+<li><b>Utilities</b> · Partner routing, question coverage checker</li>
+</ul>
+
 </details>
 
-<hr>
+<details>
+<summary><strong>Technology stack</strong></summary>
 
-<p><b>Open to collaboration with founders, developers and researchers.</b> Much of this code is private; I can walk you through it on request.</p>
+<ul>
+<li><b>AccountBuddy</b> · Python, FastAPI, PostgreSQL, Next.js</li>
+<li><b>ACN OS / Dot COS</b> · TypeScript, Cloudflare Workers, Playwright</li>
+<li><b>TopGEOClaim</b> · TypeScript, Fastify, React</li>
+</ul>
+
+<ul>
+<li><b>AI</b> · Claude Code · Codex · OpenAI API · Model Context Protocol</li>
+<li><b>Code</b> · Python · TypeScript · React · Next.js · Node.js · FastAPI</li>
+<li><b>Data and cloud</b> · PostgreSQL · Supabase · Cloudflare · Vercel · Docker</li>
+<li><b>Quality</b> · Playwright · Vitest · GitHub Actions</li>
+</ul>
+
+<details>
+<summary>Other tools I’ve worked with or tested</summary>
+
+<ul>
+<li><b>AI agents and editors</b> · Grok, Grok Bot, Gemini CLI, Cursor, Antigravity, Muse, OpenBot, Hermes, OpenHands, WorkBuddy, CodeBuddy, Docker cagent, TradingAgents</li>
+<li><b>Models</b> · Claude, Gemini, Grok, Kimi, DeepSeek, Qwen, Ollama</li>
+<li><b>Research and content</b> · CellTypist, Crawl4AI, Wigolo, SheetAgent, Streamlit, Open Design, InkOS, Hypit, Postiz, Obsidian, OpenWhispr, Typeless</li>
+<li><b>Development</b> · JavaScript, SQL, Vite, Tailwind CSS, Fastify, Express, Stripe, SQLite, SQLAlchemy, Drizzle, Prisma, Railway, Supabase CLI, Cloudflare Tunnel, GitHub CLI, uv, Bun</li>
+</ul>
+
+</details>
+</details>
+
+---
+
+**Open to collaboration** with founders, developers and researchers. I can walk you through private projects on request.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/jefflow/) &nbsp; · &nbsp; [TopGEOClaim on LinkedIn](https://www.linkedin.com/company/topgeoclaim/)
