@@ -8,11 +8,13 @@ I’m **Jeff Low**, a Singapore-based technical founder in **AI and biotechnolog
 
 My biotech work focuses on **autologous cell technologies**, which use a person’s own cells without genetic modification.
 
-### <img src="assets/cell.svg" width="45" height="36" alt="" align="absmiddle"> Human Cell OS Tools
+### <a href="https://github.com/Jefflowfuleex/hcos-file-check"><img src="assets/cell.svg" width="45" height="36" alt="" align="absmiddle"> Human Cell OS Tools</a>
 
 At **UL Bio**, I develop **Human Cell OS** to help researchers trace how a result was produced. One practical question is whether two collaborators are reviewing the same file.
 
-**File Check** · Two example exports are both 18 bytes. Changing one digit changes the SHA-256 digest, even though the file size stays the same.
+[**File Check**](https://github.com/Jefflowfuleex/hcos-file-check#try-the-example) compares files locally using Python and SHA-256. In the example below, changing one digit changes the digest while both exports remain 18 bytes.
+
+[Python source](https://github.com/Jefflowfuleex/hcos-file-check/blob/61e007cd54a2604c7cf26d004569dd6591382836/file_check.py) · [13 tests](https://github.com/Jefflowfuleex/hcos-file-check/blob/61e007cd54a2604c7cf26d004569dd6591382836/test_file_check.py) · [Cite File Check](https://github.com/Jefflowfuleex/hcos-file-check/blob/61e007cd54a2604c7cf26d004569dd6591382836/CITATION.cff)
 
 <details>
 <summary>Reproduce the comparison in Python</summary>
