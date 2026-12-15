@@ -8,13 +8,32 @@ I’m **Jeff Low**, a Singapore-based technical founder in **AI and biotechnolog
 
 My biotech work focuses on **autologous cell technologies**, which use a person’s own cells without genetic modification.
 
-### <a href="https://github.com/Jefflowfuleex/human-cell-os-tools"><img src="assets/cell.svg" width="45" height="36" alt="" align="absmiddle">Human Cell OS Tools</a>
+### <img src="assets/cell.svg" width="45" height="36" alt="" align="absmiddle"> Human Cell OS Tools
 
-At **UL Bio**, I develop **Human Cell OS** to help researchers trace how a result was produced. I published **Human Cell OS Tools** as a standalone Python toolkit for task scheduling, output verification and version tracking.
+At **UL Bio**, I develop **Human Cell OS** to help researchers trace how a result was produced. One practical question is whether two collaborators are reviewing the same file.
 
-[Python source](https://github.com/Jefflowfuleex/human-cell-os-tools/blob/c71894dfc6498d09c88bcaf9b931abd39473b1f2/dag_runtime.py) · [16 unit tests](https://github.com/Jefflowfuleex/human-cell-os-tools/blob/c71894dfc6498d09c88bcaf9b931abd39473b1f2/test_dag_runtime.py) · [Run locally](https://github.com/Jefflowfuleex/human-cell-os-tools#run-the-checks)
+**File Check** · Two example exports are both 18 bytes. Changing one digit changes the SHA-256 digest, even though the file size stays the same.
 
-The tests run locally without research data. [Cite Human Cell OS Tools](https://github.com/Jefflowfuleex/human-cell-os-tools#how-to-cite).
+<details>
+<summary>Reproduce the comparison in Python</summary>
+
+```python
+from hashlib import sha256
+
+original = b"sample,value\nA,10\n"
+revision = b"sample,value\nA,11\n"
+for export in (original, revision):
+    print(len(export), sha256(export).hexdigest()[:12])
+```
+
+| Example | Bytes | SHA-256 prefix |
+| --- | ---: | --- |
+| Original | 18 | `dfb7b015c919` |
+| Revision | 18 | `38b89f17fc54` |
+
+The example uses invented values. Use the full digest when checking files against a trusted reference.
+
+</details>
 
 ## AI engineering
 
@@ -28,7 +47,7 @@ At **[TopGEOClaim](https://topgeoclaim.com)**, I build tools for generative engi
 
 ## Other engineering work
 
-I open-source reusable components from the software I build for my companies and clients.
+I share selected tools and examples from my engineering work.
 
 ### <a href="https://github.com/Jefflowfuleex/accountbuddy-invoice-match-demo"><img src="assets/invoices.svg" width="45" height="36" alt="" align="absmiddle">AccountBuddy Demo</a>
 
