@@ -1,8 +1,22 @@
 <img src="assets/banner.svg" width="100%" alt="Technical founder · AI for human cell research · AI agents and research software">
 
-I’m **Jeff Low**, a Singapore-based technical founder in **AI and biotechnology**. I build multi-agent AI systems and research software for human cell biology.
+# Jeff Low
+
+I’m a technical founder based in Singapore. I build **research software and AI agents** for teams that need to explain how they reached a decision. My focus is AI for human cell research and business operations.
 
 [ACN Ventures](https://www.acn.ventures/) · [UL Cell](https://www.ulcell.bio/) · [LinkedIn](https://www.linkedin.com/in/jefflow/)
+
+## Try a project
+
+| Question | Start here | What you can verify |
+| --- | --- | --- |
+| Did a file change in transit? | [File Check](https://github.com/Jefflowfuleex/hcos-file-check) | Two 18-byte exports differ by one digit. Compare their digests. |
+| Can two editors use the same glossary? | [UL ARC Tools](https://github.com/Jefflowfuleex/ul-arc-tools) | Find three terminology suggestions in a bilingual notice. |
+| Why was an invoice flagged? | [AccountBuddy](https://github.com/Jefflowfuleex/accountbuddy-invoice-match-demo) | Trace 100 billed units to 80 delivered, offline. |
+| When should an agent stop? | [GroundCall](https://github.com/Jefflowfuleex/groundcall-mcp) | Compare a quote, a review decision and a rejection in a local simulation. |
+| How do I assess AI search claims? | [Awesome GEO](https://github.com/Jefflowfuleex/awesome-geo) | Compare research methods, examples and measurement options in this bilingual fork. |
+
+**First contribution** · [Try the Xero fixture task](https://github.com/Jefflowfuleex/accountbuddy-invoice-match-demo/issues/1). A small invented example and the result you expect are enough to start. Keep customer and research records private.
 
 ## Human cell research
 
@@ -12,7 +26,7 @@ My biotech work focuses on **autologous cell technologies**, which use a person�
 
 At **UL Bio**, I develop **Human Cell OS** to help researchers trace how a result was produced. One practical question is whether two collaborators are reviewing the same file.
 
-[**File Check**](https://github.com/Jefflowfuleex/hcos-file-check#try-the-example) compares files locally using Python and SHA-256. In the example below, changing one digit changes the digest while both exports remain 18 bytes.
+[**File Check**](https://github.com/Jefflowfuleex/hcos-file-check) compares files locally using Python and SHA-256. In the example below, changing one digit changes the digest while both exports remain 18 bytes.
 
 [Python source](https://github.com/Jefflowfuleex/hcos-file-check/blob/61e007cd54a2604c7cf26d004569dd6591382836/file_check.py) · [13 tests](https://github.com/Jefflowfuleex/hcos-file-check/blob/61e007cd54a2604c7cf26d004569dd6591382836/test_file_check.py) · [Cite File Check](https://github.com/Jefflowfuleex/hcos-file-check/blob/61e007cd54a2604c7cf26d004569dd6591382836/CITATION.cff)
 
@@ -48,8 +62,6 @@ At **[TopGEOClaim](https://topgeoclaim.com)**, I build tools for generative engi
 `Python` `TypeScript` `OpenAI API` `Model Context Protocol` `PostgreSQL`
 
 ## Other engineering work
-
-I share selected tools and examples from my engineering work.
 
 ### <a href="https://github.com/Jefflowfuleex/accountbuddy-invoice-match-demo"><img src="assets/invoices.svg" width="45" height="36" alt="" align="absmiddle">AccountBuddy Demo</a>
 
@@ -88,17 +100,6 @@ I share selected tools and examples from my engineering work.
 <li><b>Quality</b> · Playwright · Vitest · GitHub Actions</li>
 </ul>
 
-<details>
-<summary>Other tools I’ve worked with or tested</summary>
-
-<ul>
-<li><b>AI agents and editors</b> · Grok, Grok Bot, Gemini CLI, Cursor, Antigravity, Muse, OpenBot, Hermes, OpenHands, WorkBuddy, CodeBuddy, Docker cagent, TradingAgents</li>
-<li><b>Models</b> · Claude, Gemini, Grok, Kimi, DeepSeek, Qwen, Ollama</li>
-<li><b>Research and content</b> · CellTypist, Crawl4AI, Wigolo, SheetAgent, Streamlit, Open Design, InkOS, Hypit, Postiz, Obsidian, OpenWhispr, Typeless</li>
-<li><b>Development</b> · JavaScript, SQL, Vite, Tailwind CSS, Fastify, Express, Stripe, SQLite, SQLAlchemy, Drizzle, Prisma, Railway, Supabase CLI, Cloudflare Tunnel, GitHub CLI, uv, Bun</li>
-</ul>
-
-</details>
 </details>
 
 ---
