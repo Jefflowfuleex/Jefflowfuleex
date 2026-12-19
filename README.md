@@ -13,7 +13,7 @@ I’m a technical founder based in Singapore. I build **research software and AI
 | Did a file change in transit? | [File Check](https://github.com/Jefflowfuleex/hcos-file-check) | Two 18-byte exports differ by one digit. Compare their digests. |
 | Can two editors use the same glossary? | [UL ARC Tools](https://github.com/Jefflowfuleex/ul-arc-tools) | Find three terminology suggestions in a bilingual notice. |
 | Why was an invoice flagged? | [AccountBuddy](https://github.com/Jefflowfuleex/accountbuddy-invoice-match-demo) | Trace 100 billed units to 80 delivered, offline. |
-| When should an agent stop? | [GroundCall](https://github.com/Jefflowfuleex/groundcall-mcp) | Compare a quote, a review decision and a rejection in a local simulation. |
+| Where do I start with a business brief? | [MyBX](https://mybx.io/) | Draft an example with fictional details. MyBX is now the home for visitors from GroundCall and AsiaGround. |
 | How do I assess AI search claims? | [Awesome GEO](https://github.com/Jefflowfuleex/awesome-geo) | Compare research methods, examples and measurement options in this bilingual fork. |
 
 **First contribution** · [Try the Xero fixture task](https://github.com/Jefflowfuleex/accountbuddy-invoice-match-demo/issues/1). A small invented example and the result you expect are enough to start. Keep customer and research records private.
@@ -74,7 +74,7 @@ At **[TopGEOClaim](https://topgeoclaim.com)**, I build tools for generative engi
 <li><b>AccountBuddy</b> · Invoice matching and exception review for finance teams</li>
 <li><b>TopGEOClaim</b> · Bilingual content workflows, channel permissions and publishing budgets</li>
 <li><b>B2B sourcing marketplace</b> · Catalogue search, sourcing enquiries, events directory</li>
-<li><b>MyBX / Business Exchange</b> · Hosts, curated tables, applications, follow-ups</li>
+<li><b>MyBX / Business Exchange</b> · Explore examples and prepare a draft brief</li>
 <li><b>Knights Express / Oasis Café</b> · Digital menus, preorders, catering enquiries</li>
 <li><b>TalentPool</b> · Business websites and supporting web tools</li>
 <li><b>Exchange platform</b> · Earlier venture work</li>
